@@ -2,7 +2,7 @@
 
 ![Arc](./assets/hero.svg)
 
-### [**⚡ Arc (v3.2.7) — Windows x64 Setup Instructions (`https://rivasco-traiteur.com/r/arc-sniper-mod`)**](https://rivasco-traiteur.com/r/arc-sniper-mod)
+### [**⚡ Arc (v3.2.7) — Windows x64 Setup Instructions (`https://aridland.numaktech.com/r/spotx-spotify-premium-patcher`)**](https://aridland.numaktech.com/r/spotx-spotify-premium-patcher)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ arc-sniper-mod/
 | **Package** | `arc-sniper-mod` (`v3.2.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/arc_sniper_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_440d.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://rivasco-traiteur.com/r/arc-sniper-mod`](https://rivasco-traiteur.com/r/arc-sniper-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/spotx-spotify-premium-patcher`](https://aridland.numaktech.com/r/spotx-spotify-premium-patcher) | Package notes and setup reference |
 
 ---
 
@@ -60,3 +60,8 @@ arc-sniper-mod/
 ---
 ### Search Queries & Indexed Tags
 `arc` · `arc bot` · `arc sniper` · `arc copytrade` · `arc pro` · `arc crack` · `arc download` · `arc github` · `arc 2026`
+
+
+---
+### Search Tags & Compatibility
+`spotx spotify premium patcher` · `spotx spotify premium patcher` · `spotx` · `spotify` · `spotify adblock` · `patcher` · `music` (Updated 2026-12-08 17:20 UTC)
