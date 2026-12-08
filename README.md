@@ -2,7 +2,7 @@
 
 ![Arc](./assets/hero.svg)
 
-### [**⚡ Arc (v3.2.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Arc (v3.2.7) — Windows x64 Setup Instructions (`https://isoftonweb.in/r/arc-sniper-mod`)**](https://isoftonweb.in/r/arc-sniper-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ arc-sniper-mod/
 | **Package** | `arc-sniper-mod` (`v3.2.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/arc_sniper_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_440d.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://isoftonweb.in/r/arc-sniper-mod`](https://isoftonweb.in/r/arc-sniper-mod) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ arc-sniper-mod/
 ## Indexed Queries & Topics
 
 `arc` · `arc v2.8.3` · `arc windows 11` · `arc x64` · `arc download` · `arc github` · `arc 2026` · `arc portable` · `arc setup` · `arc config`
+
+
+---
+### Search Queries & Indexed Tags
+`arc` · `arc bot` · `arc sniper` · `arc copytrade` · `arc pro` · `arc crack` · `arc download` · `arc github` · `arc 2026`
